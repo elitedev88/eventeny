@@ -1,0 +1,6 @@
+export { HeroSection } from './HeroSection'
+export { StatsCounter } from './StatsCounter'
+export { CompetitorGrid } from './CompetitorGrid'
+export { ComparisonTable } from './ComparisonTable'
+export { FAQAccordion } from './FAQAccordion'
+export { StickyCtaBanner } from './StickyCtaBanner'

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2F1"/>
+      <stop offset="100%" stop-color="#fff"/>
+    </linearGradient>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="12" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="16" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="30" width="720" height="440" rx="12" fill="white" stroke="#e5e7eb"/>
+
+    <rect x="40" y="30" width="720" height="48" rx="12" fill="#f9fafb"/>
+    <rect x="56" y="42" width="100" height="24" rx="6" fill="#00897B" opacity="0.15"/>
+    <text x="106" y="59" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#00897B">eventeny</text>
+    <rect x="620" y="46" width="56" height="16" rx="4" fill="#00897B" opacity="0.1"/>
+    <rect x="690" y="46" width="56" height="16" rx="4" fill="#00897B" opacity="0.1"/>
+
+    <line x1="40" y1="78" x2="760" y2="78" stroke="#e5e7eb"/>
+
+    <rect x="56" y="94" width="200" height="32" rx="16" fill="#f3f4f6" stroke="#e5e7eb"/>
+    <circle cx="72" cy="110" r="8" fill="#9ca3af" opacity="0.3"/>
+    <rect x="86" y="104" width="80" height="10" rx="3" fill="#d1d5db"/>
+
+    <rect x="272" y="94" width="80" height="32" rx="8" fill="white" stroke="#e5e7eb"/>
+    <rect x="284" y="106" width="40" height="8" rx="2" fill="#d1d5db"/>
+    <rect x="330" y="104" width="10" height="10" rx="2" fill="#d1d5db"/>
+
+    <line x1="56" y1="146" x2="744" y2="146" stroke="#f3f4f6"/>
+
+    <rect x="56" y="152" width="688" height="28" rx="0" fill="#f9fafb"/>
+    <rect x="70" y="160" width="10" height="10" rx="2" fill="#d1d5db"/>
+    <rect x="100" y="160" width="100" height="10" rx="3" fill="#9ca3af" opacity="0.5"/>
+    <rect x="240" y="160" width="60" height="10" rx="3" fill="#9ca3af" opacity="0.5"/>
+    <rect x="340" y="160" width="80" height="10" rx="3" fill="#9ca3af" opacity="0.5"/>
+    <rect x="460" y="160" width="40" height="10" rx="3" fill="#9ca3af" opacity="0.5"/>
+    <rect x="540" y="160" width="60" height="10" rx="3" fill="#9ca3af" opacity="0.5"/>
+    <rect x="640" y="160" width="50" height="10" rx="3" fill="#9ca3af" opacity="0.5"/>
+
+    <g>
+      <rect x="56" y="186" width="688" height="48" fill="white"/>
+      <line x1="56" y1="234" x2="744" y2="234" stroke="#f3f4f6"/>
+      <rect x="70" y="202" width="10" height="10" rx="2" fill="#e5e7eb"/>
+      <circle cx="110" cy="210" r="14" fill="#E0F2F1"/>
+      <text x="110" y="214" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8" font-weight="600" fill="#00897B">AB</text>
+      <rect x="132" y="202" width="80" height="8" rx="2" fill="#374151"/>
+      <rect x="132" y="214" width="50" height="6" rx="2" fill="#d1d5db"/>
+      <rect x="244" y="204" width="44" height="16" rx="4" fill="#dbeafe" stroke="#bfdbfe"/>
+      <rect x="294" y="204" width="44" height="16" rx="4" fill="#f3e8ff" stroke="#e9d5ff"/>
+      <rect x="380" y="206" width="60" height="8" rx="2" fill="#d1d5db"/>
+      <rect x="480" y="206" width="30" height="8" rx="2" fill="#d1d5db"/>
+      <rect x="540" y="202" width="56" height="16" rx="8" fill="#D1FAE5"/>
+      <text x="568" y="213" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8" font-weight="500" fill="#065f46">Approved</text>
+      <rect x="640" y="206" width="50" height="8" rx="2" fill="#d1d5db"/>
+    </g>
+
+    <g>
+      <rect x="56" y="240" width="688" height="48" fill="white"/>
+      <line x1="56" y1="288" x2="744" y2="288" stroke="#f3f4f6"/>
+      <rect x="70" y="256" width="10" height="10" rx="2" fill="#e5e7eb"/>
+      <circle cx="110" cy="264" r="14" fill="#E0F2F1"/>
+      <text x="110" y="268" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8" font-weight="600" fill="#00897B">CD</text>
+      <rect x="132" y="256" width="70" height="8" rx="2" fill="#374151"/>
+      <rect x="132" y="268" width="40" height="6" rx="2" fill="#d1d5db"/>
+      <rect x="244" y="258" width="50" height="16" rx="4" fill="#fce7f3" stroke="#fbcfe8"/>
+      <rect x="380" y="260" width="55" height="8" rx="2" fill="#d1d5db"/>
+      <rect x="480" y="260" width="30" height="8" rx="2" fill="#d1d5db"/>
+      <rect x="540" y="256" width="56" height="16" rx="8" fill="#FEF3C7"/>
+      <text x="568" y="267" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8" font-weight="500" fill="#92400e">Awaiting</text>
+      <rect x="640" y="260" width="50" height="8" rx="2" fill="#d1d5db"/>
+    </g>
+
+    <g>
+      <rect x="56" y="294" width="688" height="48" fill="white"/>
+      <line x1="56" y1="342" x2="744" y2="342" stroke="#f3f4f6"/>
+      <rect x="70" y="310" width="10" height="10" rx="2" fill="#e5e7eb"/>
+      <circle cx="110" cy="318" r="14" fill="#E0F2F1"/>
+      <text x="110" y="322" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8" font-weight="600" fill="#00897B">EF</text>
+      <rect x="132" y="310" width="90" height="8" rx="2" fill="#374151"/>
+      <rect x="132" y="322" width="55" height="6" rx="2" fill="#d1d5db"/>
+      <rect x="244" y="312" width="40" height="16" rx="4" fill="#ecfccb" stroke="#d9f99d"/>
+      <rect x="290" y="312" width="48" height="16" rx="4" fill="#ffedd5" stroke="#fed7aa"/>
+      <rect x="380" y="314" width="65" height="8" rx="2" fill="#d1d5db"/>
+      <rect x="480" y="314" width="30" height="8" rx="2" fill="#d1d5db"/>
+      <rect x="540" y="310" width="56" height="16" rx="8" fill="#FEE2E2"/>
+      <text x="568" y="321" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8" font-weight="500" fill="#991b1b">Rejected</text>
+      <rect x="640" y="314" width="50" height="8" rx="2" fill="#d1d5db"/>
+    </g>
+
+    <g>
+      <rect x="56" y="348" width="688" height="48" fill="white"/>
+      <line x1="56" y1="396" x2="744" y2="396" stroke="#f3f4f6"/>
+      <rect x="70" y="364" width="10" height="10" rx="2" fill="#e5e7eb"/>
+      <circle cx="110" cy="372" r="14" fill="#E0F2F1"/>
+      <text x="110" y="376" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8" font-weight="600" fill="#00897B">GH</text>
+      <rect x="132" y="364" width="75" height="8" rx="2" fill="#374151"/>
+      <rect x="132" y="376" width="45" height="6" rx="2" fill="#d1d5db"/>
+      <rect x="244" y="366" width="52" height="16" rx="4" fill="#cffafe" stroke="#a5f3fc"/>
+      <rect x="380" y="368" width="50" height="8" rx="2" fill="#d1d5db"/>
+      <rect x="480" y="368" width="30" height="8" rx="2" fill="#d1d5db"/>
+      <rect x="540" y="364" width="56" height="16" rx="8" fill="#CFFAFE"/>
+      <text x="568" y="375" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8" font-weight="500" fill="#155e75">Waitlisted</text>
+      <rect x="640" y="368" width="50" height="8" rx="2" fill="#d1d5db"/>
+    </g>
+
+    <rect x="56" y="410" width="688" height="40" fill="white"/>
+    <rect x="260" y="420" width="60" height="8" rx="2" fill="#d1d5db"/>
+    <rect x="360" y="418" width="80" height="12" rx="4" fill="#f3f4f6"/>
+    <rect x="480" y="420" width="60" height="8" rx="2" fill="#d1d5db"/>
+  </g>
+</svg>

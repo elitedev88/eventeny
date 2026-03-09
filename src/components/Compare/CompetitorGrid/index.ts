@@ -1,0 +1,1 @@
+export { CompetitorGrid } from './CompetitorGrid'
